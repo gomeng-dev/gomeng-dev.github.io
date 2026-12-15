@@ -1,0 +1,25 @@
+/* Local refinements to the shared GitHub Pages document layout. */
+body { word-break: keep-all; line-break: strict; }
+header, main, footer { padding-inline: clamp(20px, 5vw, 44px); }
+header { padding-block: 14px; }
+header a, nav span, .links a { display: inline-flex; align-items: center; min-height: 44px; }
+nav { font-size: 15px; column-gap: 18px; row-gap: 0; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--accent); text-decoration: underline; }
+nav [aria-current] { color: var(--accent); font-weight: 700; box-shadow: inset 0 -2px var(--accent); }
+main { padding-block: clamp(26px, 4vw, 44px); }
+.eyebrow { margin: 0; color: var(--accent); font-size: 14px; font-weight: 650; }
+.intro { margin-block: 24px 16px; font-size: clamp(17px, 2vw, 19px); line-height: 1.65; font-weight: 500; }
+h2 { padding-top: 24px; border-top: 1px solid var(--line); }
+dl { margin-bottom: 0; }
+dt { margin-top: 20px; }
+dd { color: var(--muted); }
+.links { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 0; font-weight: 600; }
+footer p { display: flex; flex-wrap: wrap; column-gap: 12px; margin: 0; }
+.skip { position: fixed; inset: 8px auto auto 8px; padding: 8px 15px; background: var(--surface); transform: translateY(-160%); }
+.skip:focus { transform: none; }
+@media (max-width: 615px) {
+  header { flex-direction: column; gap: 0; align-items: flex-start; padding-block: 6px 0; }
+  nav { column-gap: 14px; font-size: 14px; }
+  h2 { margin-top: 28px; padding-top: 20px; font-size: 20px; }
+}
