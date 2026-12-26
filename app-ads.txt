@@ -1110,3 +1110,5 @@ bigo.sg, ode9zppshu, RESELLER
 optimanetwork.com, 320005, RESELLER
 zetaglobal.net, 551, RESELLER
 limpid.tv, 929556, RESELLER
+vungle.com, 6b2fb307ae82ffc7c305bfe2, DIRECT, c107d686becd2d77
+liftoff.ai, 6b2fb307ae82ffc7c305bfe2, DIRECT, c107d686becd2d77
